@@ -62,26 +62,27 @@ def display_records():
     if not records:
         print("No records to display.")
         return
-    for rec_id, (name, role) in sorted(records.items()):
+    for rec_id, (name) in sorted(records.items()):
         print(f"{rec_id} --> {name}")
 
 
 actions = {"1": add_record,"2": search_record,"3": update_record,"4": delete_record,"5": display_records}
-while True:
-	print("\n===== Record Management =====")
-        print("1. Add record")
-        print("2. Search record")
-        print("3. Update record")
-        print("4. Delete record")
-        print("5. Display all records")
-        print("6. Exit")
-        choice = input("Enter your choice (1-6): ").strip()
 
-        if choice == "6":
-            print("Goodbye!")
-            break
-        action = actions.get(choice)
-        if action:
-            action()
-        else:
-            print("Invalid choice. Please enter a number from 1 to 6.")
+while True:
+	# print("\n===== Record Management =====") 
+    print("1. Add record")
+    print("2. Search record")
+    print("3. Update record")
+    print("4. Delete record")
+    print("5. Display all records")
+    print("6. Exit")
+    choice = input("Enter your choice (1-6): ").strip()
+
+    if choice == "6":
+        print("Goodbye!")
+        break
+    action = actions.get(choice)
+    if action:
+        action()
+    else:
+        print("Invalid choice. Please enter a number from 1 to 6.")
