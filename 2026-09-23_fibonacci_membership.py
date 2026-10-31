@@ -2,9 +2,9 @@
 
 
 def fibo_term(n):
-    t1=0
-    t2=1
-    t3=t1+t2
+    t1 = 0
+    t2 = 1
+    t3 = t1 + t2
 
     while True:
         if n == t3:
@@ -12,9 +12,10 @@ def fibo_term(n):
         elif n < t3:
             return False
         else:
-            t1=t2
-            t2=t3
-            t3=t1+t2
+            t1 = t2
+            t2 = t3
+            t3 = t1 + t2
+
 
 n = int(input("Enter the number: "))
 

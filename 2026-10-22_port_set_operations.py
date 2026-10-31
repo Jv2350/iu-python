@@ -1,5 +1,5 @@
-# Write a Python program to create two sets of open ports of two servers and display the union, 
-# intersection and difference of the sets. 
+# Write a Python program to create two sets of open ports of two servers and display the union,
+# intersection and difference of the sets.
 
 server1_ports = {21, 22, 80, 443, 3306, 8080}
 server2_ports = {22, 25, 80, 443, 5432, 8443}

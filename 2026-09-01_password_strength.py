@@ -1,5 +1,6 @@
 # wrtie a python function to check wheather the given password is strong, medium or weak by assinging score values
 
+
 def password_strength(password):
     score = 0
 
@@ -27,6 +28,7 @@ def password_strength(password):
         return "Medium"
     else:
         return "Weak"
+
 
 password = input("Enter your password: ")
 score = password_strength(password)
