@@ -1,4 +1,4 @@
-#Using Pandas, find the top 5 IP addresses having the most failed logins and plot them as a bar chart. Save the chart as an image. 
+# Using Pandas, find the top 5 IP addresses having the most failed logins and plot them as a bar chart. Save the chart as an image.
 
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -19,4 +19,3 @@ plt.ylabel("Failed Logins")
 plt.tight_layout()
 plt.savefig("top5_failed_ips.png")
 plt.show()
-

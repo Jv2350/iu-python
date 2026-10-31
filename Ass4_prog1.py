@@ -1,4 +1,4 @@
-# Write a Python program using requests to fetch a web page (a local test page) and display the status code, response headers and the page size. 
+# Write a Python program using requests to fetch a web page (a local test page) and display the status code, response headers and the page size.
 
 import requests
 
@@ -12,7 +12,7 @@ for key, value in response.headers.items():
 
 print("\nPage size:", len(response.content), "bytes")
 
-'''
+"""
 Steps to run:
 1. Start the default python server by giving command on terminal as
     $python3 -m http.server  
@@ -34,3 +34,4 @@ Steps to run:
 4. Run the python program on another terminal as:
 	$python program_name.py
 5. At the end stop the server by pressing ctrl+c
+"""

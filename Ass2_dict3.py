@@ -1,6 +1,7 @@
 # Write a Python program to store student/user records (id, name,age) as a dictionary of tuples. Provide a menu-driven interface to add, search, update, delete and display records using functions.
 
-records = {}   # {id: name}  
+records = {}  # {id: name}
+
 
 def add_record():
     rec_id = input("Enter ID: ").strip()
@@ -66,23 +67,28 @@ def display_records():
         print(f"{rec_id} --> {name}")
 
 
-actions = {"1": add_record,"2": search_record,"3": update_record,"4": delete_record,"5": display_records}
+actions = {
+    "1": add_record,
+    "2": search_record,
+    "3": update_record,
+    "4": delete_record,
+    "5": display_records,
+}
 while True:
-	print("\n===== Record Management =====")
-        print("1. Add record")
-        print("2. Search record")
-        print("3. Update record")
-        print("4. Delete record")
-        print("5. Display all records")
-        print("6. Exit")
-        choice = input("Enter your choice (1-6): ").strip()
+    print("\n===== Record Management =====")
+    print("1. Add record")
+    print("2. Search record")
+    print("3. Update record")
+    print("4. Delete record")
+    print("5. Display all records")
+    print("6. Exit")
+    choice = input("Enter your choice (1-6): ").strip()
 
-        if choice == "6":
-            print("Goodbye!")
-            break
-        action = actions.get(choice)
-        if action:
-            action()
-        else:
-            print("Invalid choice. Please enter a number from 1 to 6.")
-
+    if choice == "6":
+        print("Goodbye!")
+        break
+    action = actions.get(choice)
+    if action:
+        action()
+    else:
+        print("Invalid choice. Please enter a number from 1 to 6.")
