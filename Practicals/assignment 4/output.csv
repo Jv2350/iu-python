@@ -1,0 +1,12 @@
+Type,Value
+Email,info@example.com
+Email,admin@example.com
+Email,sales.team@company.co.in
+Email,support@mysite.org
+Input Name,username
+Input Name,user_email
+Input Name,user_password
+Input Name,age
+Input Name,gender
+Input Name,gender
+Input Name,newsletter

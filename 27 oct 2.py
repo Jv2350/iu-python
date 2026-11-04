@@ -1,7 +1,3 @@
-# hey hii what is you name?
-# my name is jayesh!!
-
-# what yours?
 
 # write a py script to accept a filename from user and copy the  
 # 1. replace multiple spaces with single spaces1
