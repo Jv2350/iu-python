@@ -1,22 +1,23 @@
-'''write a python script to accept two matrices and perform following opperation on it:-
+"""write a python script to accept two matrices and perform following opperation on it:-
 1.addition
 2.multiplication
 3.check whether the first matrix is upper triangular
 4. check whether the second matrix is lower trangular
-5.check first matrix is symmetric'''
+5.check first matrix is symmetric"""
+
 import numpy as np
 
 d = int(input("Enter the dimension of the matrix: "))
-print("Enter first matrix", d*d, "values separated by one space:")
+print("Enter first matrix", d * d, "values separated by one space:")
 input_str = input()
-arr = np.fromstring(input_str, dtype=float, sep=' ')
-if len(arr) != d*d:
+arr = np.fromstring(input_str, dtype=float, sep=" ")
+if len(arr) != d * d:
     print("Wrong number of values for first matrix")
 else:
-    print("Enter second matrix", d*d, "values separated by one space:")
+    print("Enter second matrix", d * d, "values separated by one space:")
     input_str1 = input()
-    arr1 = np.fromstring(input_str1, dtype=float, sep=' ')
-    if len(arr1) != d*d:
+    arr1 = np.fromstring(input_str1, dtype=float, sep=" ")
+    if len(arr1) != d * d:
         print("Wrong number of values for second matrix")
     else:
         mat1 = arr.reshape((d, d))
@@ -27,7 +28,9 @@ else:
         print(mat2)
         while True:
             print("\n----- MENU -----")
-            print("1. Addition\n2. Multiplication\n3. Check first matrix is Upper Triangular\n4. Check second matrix is Lower Triangular\n5. Check first matrix is Symmetric\n6.exit")
+            print(
+                "1. Addition\n2. Multiplication\n3. Check first matrix is Upper Triangular\n4. Check second matrix is Lower Triangular\n5. Check first matrix is Symmetric\n6.exit"
+            )
             ch = int(input("Enter your choice: "))
             match ch:
                 case 1:

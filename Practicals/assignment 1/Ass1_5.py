@@ -1,11 +1,11 @@
-#Write a program to accept the filename, check the extension of it and show the appropriate warning message
-filename=input("Enter the filename:: ")
-ext=filename.split(".")
-if len(ext)!=2:
+# Write a program to accept the filename, check the extension of it and show the appropriate warning message
+filename = input("Enter the filename:: ")
+ext = filename.split(".")
+if len(ext) != 2:
     print("Wrong Filename")
 else:
     match ext[1]:
-        case "exe" | "out": 
+        case "exe" | "out":
             print("this ia an executable file")
         case "txt":
             print("This is a text file")

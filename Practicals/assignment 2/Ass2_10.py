@@ -1,25 +1,27 @@
-'''Write a python program to accept a sentence, and using a dictionary display the frequency of each word.
-Also display the most frequent word.'''
+"""Write a python program to accept a sentence, and using a dictionary display the frequency of each word.
+Also display the most frequent word."""
 
 import string
 
+
 def word_frequency(sentence):
-    cleaned=sentence.lower().translate(str.maketrans("","",string.punctuation))
-    freq={}
+    cleaned = sentence.lower().translate(str.maketrans("", "", string.punctuation))
+    freq = {}
     for word in cleaned.split():
-        freq[word]=freq.get(word,0)+1
+        freq[word] = freq.get(word, 0) + 1
     return freq
 
-sentence =input("Enter a sentence: ").strip()
+
+sentence = input("Enter a sentence: ").strip()
 if not sentence:
     print("No sentence entered ")
 else:
-    freq=word_frequency(sentence)
+    freq = word_frequency(sentence)
     if not freq:
         print("No words found ")
     else:
         print("\nWord frequencies:")
-for word, count in sorted(freq.items(),key=lambda item:item[1], reverse=True):
+for word, count in sorted(freq.items(), key=lambda item: item[1], reverse=True):
     print(f"{word:<15} : {count}")
 
 # most frequent word(s): handle ties by collecting every word with max count

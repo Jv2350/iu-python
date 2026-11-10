@@ -1,4 +1,4 @@
-#Write a python script to accept 'n' strings from user and display all even length strings. Do not accept duplicate strings.
+# Write a python script to accept 'n' strings from user and display all even length strings. Do not accept duplicate strings.
 n = int(input("Enter number of strings:: "))
 mystr = set()
 print(f"Enter {n} Strings:: ")
@@ -11,5 +11,5 @@ while len(mystr) < n:
 
 print("\nEven length string::")
 for string in mystr:
-    if len(string) % 2 ==0:
+    if len(string) % 2 == 0:
         print(f" - {string} (length:  {len(string)})")

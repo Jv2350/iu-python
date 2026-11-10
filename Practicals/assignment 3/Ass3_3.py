@@ -1,18 +1,19 @@
-'''Write a python program to add student records(rollno, name, marks) into a binary file. Write a code to 
-search a particular roll number and to display all records.'''
+"""Write a python program to add student records(rollno, name, marks) into a binary file. Write a code to
+search a particular roll number and to display all records."""
 
 import pickle
+
 FILE = "students.dat"
-#add records
+# add records
 n = int(input("How many records to add: "))
 with open(FILE, "ab") as f:
     for _ in range(n):
         roll = int(input("Roll no: "))
         name = input("Name: ")
         marks = float(input("Marks: "))
-        pickle.dump({"roll": roll, "name": name, "marks": marks},f)
+        pickle.dump({"roll": roll, "name": name, "marks": marks}, f)
 
-#display all records
+# display all records
 print("\nAll records: ")
 with open(FILE, "rb") as f:
     while True:
@@ -22,7 +23,7 @@ with open(FILE, "rb") as f:
         except EOFError:
             break
 
-#search record
+# search record
 search_roll = int(input("\nEnter roll no to search: "))
 found = False
 with open(FILE, "rb") as f:

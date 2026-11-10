@@ -1,16 +1,16 @@
-'''
+"""
 Build a tool to analyze authentication logs. Each line has the format:
-	2026-10-27 09:15:32,192.168.1.10,LOGIN_FAILED,admin
+        2026-10-27 09:15:32,192.168.1.10,LOGIN_FAILED,admin
 Write a python script that reads a log file and counts failed login attempts per IP address.
 1. Handle FileNotFoundError and PermissionError separately, with different messages.
-2. Malformed lines (wrong number of fields, invalid IP format, unparseable timestamp) must not crash the program. 
+2. Malformed lines (wrong number of fields, invalid IP format, unparseable timestamp) must not crash the program.
    Log them to a separate list with the line number and the reason, then continue processing.
 3. Use ipaddress.ip_address() to validate IPs and catch the exception it raises.
 4. Use the with statement for file handling.
 5. At the end, print the offending IPs and a summary of how many lines were skipped.
-'''
+"""
 
-'''
+"""
 sample_auth.log file 
 
 2026-10-27 09:15:32,192.168.1.10,LOGIN_FAILED,admin
@@ -22,12 +22,13 @@ sample_auth.log file
 only,two,fields
 2026-10-27 09:18:00,10.0.0.99,LOGIN_FAILED,sameer
 
-'''
+"""
 
 import ipaddress
 import sys
 from collections import Counter
 from datetime import datetime
+
 
 # Return (timestamp, ip, event, user) or raise ValueError with a error message.
 def parse_line(line):
@@ -44,6 +45,7 @@ def parse_line(line):
     except ValueError:
         raise ValueError(f"invalid IP address '{ip}'")
     return ts, ip, event, user
+
 
 def analyze(filename):
     failed = Counter()
@@ -71,17 +73,18 @@ def analyze(filename):
         print(f"Error: file is not valid UTF-8 ({e.reason}).")
         return
 
-    print("Offending IPs:")    
+    print("Offending IPs:")
     for ip, count in failed.items():
         print(f"{ip} ----> {count} failed attempts")
     print(f"\nSkipped lines are: {len(skipped)}")
     for lineno, reason in skipped:
         print(f"line {lineno}: {reason}")
 
+
 # main block ---- command line argument
 analyze(sys.argv[1] if len(sys.argv) > 1 else "auth.log")
 
-''' 
+""" 
 execute as follows on $ prompt
 $python Ass2_exception_log_analyzer.py sample_auth.log
-'''
+"""
