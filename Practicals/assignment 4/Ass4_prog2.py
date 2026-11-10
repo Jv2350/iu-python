@@ -1,4 +1,4 @@
-# Write a Python program using BeautifulSoup to extract and display the title and all hyperlinks of a given HTML page. 
+# Write a Python program using BeautifulSoup to extract and display the title and all hyperlinks of a given HTML page.
 
 import requests
 from bs4 import BeautifulSoup
@@ -8,15 +8,15 @@ html = requests.get(url).text
 
 soup = BeautifulSoup(html, "html.parser")
 if soup.title:
-    print("Title:",soup.title.string)
+    print("Title:", soup.title.string)
 else:
     print("No title tag found in this HTML.")
 
 print("\nHyperlinks:")
 for link in soup.find_all("a"):
     print(link.get("href"))
-    
-''' 
+
+""" 
 index.html
 
 <html>
@@ -27,4 +27,4 @@ index.html
 <a href="previous.html">Previous
 </body>
 </html>
-'''
+"""

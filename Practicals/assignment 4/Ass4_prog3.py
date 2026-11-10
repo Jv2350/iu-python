@@ -1,6 +1,6 @@
-# Write a Python program using python-nmap to scan ports 1-100 of 127.0.0.1 and display the 
-#open ports with service names. 
- 
+# Write a Python program using python-nmap to scan ports 1-100 of 127.0.0.1 and display the
+# open ports with service names.
+
 import nmap
 
 scanner = nmap.PortScanner()

@@ -1,5 +1,5 @@
 # Pracice Set
-# Write a menu-driven user registration and login program: passwords are stored as salted hashes in a file 
+# Write a menu-driven user registration and login program: passwords are stored as salted hashes in a file
 # (never as plain text); allow only 3 login attempts; enforce a password-strength policy at registration.
 
 import hashlib
@@ -8,8 +8,10 @@ import re
 
 USER_FILE = "users.txt"
 
+
 def hash_password(password, salt):
     return hashlib.pbkdf2_hmac("sha256", password.encode(), salt, 100000)
+
 
 def check_strength(password):
     if len(password) < 8:
@@ -22,7 +24,8 @@ def check_strength(password):
         return "Password needs a digit"
     if not re.search("[^A-Za-z0-9]", password):
         return "Password needs a special character"
-    return None   # None means the password is OK
+    return None  # None means the password is OK
+
 
 def load_users():
     users = {}
@@ -32,6 +35,7 @@ def load_users():
                 name, salt, h = line.strip().split(":")
                 users[name] = (salt, h)
     return users
+
 
 def register():
     users = load_users()
@@ -53,6 +57,7 @@ def register():
         f.write(f"{username}:{salt.hex()}:{h.hex()}\n")
     print("Registration successful")
 
+
 def login():
     users = load_users()
     username = input("Username: ").strip()
@@ -68,6 +73,7 @@ def login():
             return
         print("Wrong password")
     print("Too many failed attempts. Login blocked.")
+
 
 while True:
     print("\n1. Register\n2. Login\n3. Exit")

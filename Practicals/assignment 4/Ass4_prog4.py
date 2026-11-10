@@ -1,5 +1,4 @@
-# Write a Python program using Scapy to create an ICMP echo request packet for 127.0.0.1, display its layers using show() 
-and send it.
+# Write a Python program using Scapy to create an ICMP echo request packet for 127.0.0.1, display its layers using show()  and send it.
 
 from scapy.all import IP, ICMP, send, sr1
 

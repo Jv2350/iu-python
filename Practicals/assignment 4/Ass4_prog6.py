@@ -36,7 +36,7 @@ print("Emails found:", emails)
 print("Input names found:", input_names)
 print("Saved to output.csv")
 
-''
+'''
 To run this script, first create html file having some email ids and a form containing input fields such as text box, 
 radio button, checkbox, etc.
 
