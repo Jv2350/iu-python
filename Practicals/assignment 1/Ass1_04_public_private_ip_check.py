@@ -1,4 +1,4 @@
-# Write a python program to check the given ip address is public or private
+i# Write a python program to check the given ip address is public or private
 
 ip = input("Enter the ip address")
 ipstr = ip.split(".")

@@ -1,0 +1,1 @@
+Sample input file for the SHA-256 file integrity demonstration.

@@ -1,4 +1,4 @@
-# Write a Python program using Scapy to send a TCP SYN packet to ports 20-30 of 127.0.0.1 and report which ports 
+# Write a Python program using Scapy to send a TCP SYN packet to ports 20-30 of 127.0.0.1 and report which ports
 # are open (SYN-ACK received).
 from scapy.all import IP, TCP, sr1, send
 
@@ -19,8 +19,8 @@ for port in range(20, 31):
     else:
         print(f"Port {port}: Closed")
 
-'''
+"""
 To run this script, open another terminal and start python server listen on port no. 25
 python -m http.server 25
 
-'''
+"""

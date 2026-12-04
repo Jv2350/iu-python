@@ -1,8 +1,9 @@
-# Write a Python program to calculate the SHA-256 hash of a file and to verify whether a file has been modified by 
+# Write a Python program to calculate the SHA-256 hash of a file and to verify whether a file has been modified by
 # comparing it with a stored hash value.
 
 import hashlib
 import os
+
 
 def get_file_hash(filename):
     sha = hashlib.sha256()
@@ -14,6 +15,7 @@ def get_file_hash(filename):
                 break
             sha.update(chunk)
     return sha.hexdigest()
+
 
 filename = input("Enter file name: ")
 

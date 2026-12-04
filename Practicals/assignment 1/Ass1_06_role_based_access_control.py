@@ -1,7 +1,6 @@
 # Write a program to determine whether a user should be granted, denied or restricted access based to role and authentication states.
 
-
-users = {"ramesh": "admin", "geeta": "analyst", "sagar": "user", "deepa": "user"}
+users = {"Jayesh": "admin", "Jay": "analyst", "Yash": "user", "Samay": "user"}
 name = input("Enter your name:").lower()
 authenticated = input("Are you authenticated? (yes/no): ").lower()
 

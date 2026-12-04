@@ -1,9 +1,9 @@
-# Write a Python program to encrypt the contents of a text file using Fernet and save the key and the encrypted file 
+# Write a Python program to encrypt the contents of a text file using Fernet and save the key and the encrypted file
 # separately. Write another program to decrypt the file. Show that decryption fails with a wrong key.
 
-'''
+"""
 pip install cryptography twisted
-'''
+"""
 
 # encrypt_file.py
 from cryptography.fernet import Fernet
@@ -58,10 +58,10 @@ with open("wrong.key", "wb") as f:
 print("wrong.key created")
 
 
-'''
+"""
 Run this program using following steps:
 Create test.txt with some text.
 Run encrypt_file.py and enter test.txt.
 Run decrypt_file.py with test.txt.enc and secret.key. It shows the text.
 Run make_wrong_key.py, then run decrypt_file.py with test.txt.enc and wrong.key. It prints “Decryption FAILED”.
-'''
+"""

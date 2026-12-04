@@ -1,4 +1,4 @@
-# Write a Python program that demonstrates a dictionary attack against an unsalted MD5 hash using a small wordlist, 
+# Write a Python program that demonstrates a dictionary attack against an unsalted MD5 hash using a small wordlist,
 # and then shows that adding a salt and PBKDF2 makes the same attack fail. (Use only your own test data.)
 
 import hashlib
@@ -7,7 +7,7 @@ import os
 wordlist = ["apple", "123456", "password", "sunshine", "letmein", "qwerty"]
 
 # ---------- Part 1: attack on an unsalted MD5 hash ----------
-secret = "sunshine"                       # our own test password
+secret = "sunshine"  # our own test password
 md5_hash = hashlib.md5(secret.encode()).hexdigest()
 print("Stored MD5 hash:", md5_hash)
 

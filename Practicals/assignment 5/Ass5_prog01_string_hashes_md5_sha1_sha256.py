@@ -1,8 +1,7 @@
-'''
+"""
 Need to install
 pip install cryptography
-'''
-
+"""
 
 # Write a Python program to accept a string and display its MD5, SHA-1 and SHA-256 hash values using hashlib.
 
